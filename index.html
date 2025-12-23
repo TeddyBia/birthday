@@ -1,0 +1,143 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Em iu của anhhhh 😘</title>
+  <link rel="stylesheet" href="./index.css" />
+</head>
+
+<body>
+  <!-- Decorative blobs -->
+  <div class="bg-blobs" aria-hidden="true">
+    <span class="blob b1"></span>
+    <span class="blob b2"></span>
+    <span class="blob b3"></span>
+  </div>
+
+  <header class="topbar">
+    <div class="brand">
+      <div class="logo" aria-hidden="true">♥</div>
+      <div class="brand-text">
+        <h1 id="pageTitle">Iu em 😍</h1>
+        <p class="muted">Iu em Trúc Lâm Nhã :)))</p>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <!-- Hero -->
+    <section class="hero card reveal">
+      <!-- Heart letter button (top-right) -->
+      <button class="hero-letter-btn" id="envelopeBtn" type="button" aria-label="Mở lá thư">
+        <span class="heart-mini" aria-hidden="true">♥</span>
+      </button>
+
+      <div class="hero-left">
+        <button class="avatar avatar-btn" id="avatar" type="button" aria-label="Mở kỉ niệm"></button>
+
+        <div>
+          <h2 class="name" id="fullName">—</h2>
+          <div class="meta">
+            <span class="pill" id="nickname">—</span>
+            <span class="pill soft" id="zodiac">—</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="hero-right">
+        <div class="stat">
+          <div class="stat-title">Sinh nhật 🎂</div>
+          <div class="stat-value" id="birthdayText">--/--/----</div>
+        </div>
+
+        <div class="stat">
+          <div class="stat-title">Ngày tìm hiểu 😘</div>
+          <div class="stat-value" id="understandingText">--/--/----</div>
+        </div>
+
+        <div class="stat">
+          <div class="stat-title">Ngày chúng mình quen nhau 😘</div>
+          <div class="stat-value" id="relationshipText">--/--/----</div>
+        </div>
+
+        <!-- 😘 Button -->
+        <button class="kiss-btn" id="btnKiss" type="button" aria-label="Gửi lời chúc">
+          <span class="kiss k1">😘</span>
+          <span class="kiss k2">😘</span>
+          <span class="kiss k3">😘</span>
+        </button>
+      </div>
+    </section>
+
+    <div class="grid">
+      <!-- Sở thích -->
+      <section class="card reveal">
+        <div class="card-head">
+          <h3>💗 Sở thích</h3>
+        </div>
+        <div class="chips" id="interests"></div>
+        <p class="card-foot">Còn 1000 cái sở thích nữa, anh cho hiện 1 số cái anh thấy bé thích nhất hoi nhá 😍</p>
+      </section>
+
+      <!-- Ưu điểm -->
+      <section class="card reveal">
+        <div class="card-head">
+          <h3>😘 Ưu điểm</h3>
+        </div>
+        <ul class="list" id="advantages"></ul>
+        <p class="card-foot">Nào nghĩ ra thêm anh ghi vô nè :)))</p>
+      </section>
+
+      <!-- Nhược điểm -->
+      <section class="card reveal">
+        <div class="card-head">
+          <h3>💢 Nhược điểm</h3>
+        </div>
+        <ul class="list" id="disadvantages"></ul>
+        <p class="card-foot">Bla bla bla............</p>
+      </section>
+    </div>
+  </main>
+
+  <!-- ✅ Modal: Letter (simple popup) -->
+  <dialog class="modal letter-modal" id="letterModal" aria-label="Lá thư">
+    <div class="letter-pop" role="document">
+      <div class="letter-content">
+        <div class="paper-scroll" id="letterScroll">
+          <div class="paper-inner" id="letterContent"></div>
+          <div class="scroll-spacer" aria-hidden="true"></div>
+        </div>
+      </div>
+
+      <div class="letter-actions">
+        <button class="btn-close-red" id="btnCloseLetter" type="button" disabled>
+          Close
+        </button>
+      </div>
+    </div>
+  </dialog>
+
+  <!-- Modal: Memories -->
+  <dialog class="modal memory-modal" id="memoryModal" aria-label="Kỉ niệm của 2 chúng ta">
+    <div class="memory-shell">
+      <div class="memory-head">
+        <h3>💞 Kỉ niệm của 2 chúng ta</h3>
+        <button class="btn ghost tiny" id="btnCloseMemory" type="button">Đóng</button>
+      </div>
+
+      <div class="memory-arc" id="memoryArc" aria-label="Bộ sưu tập kỉ niệm"></div>
+
+      <div class="memory-detail">
+        <div class="memory-preview" id="memoryPreview" aria-hidden="true"></div>
+        <div class="memory-text">
+          <h4 id="memoryTitle">—</h4>
+          <p id="memoryDesc" class="muted">—</p>
+        </div>
+      </div>
+    </div>
+  </dialog>
+
+  <script src="./index.js"></script>
+</body>
+</html>
